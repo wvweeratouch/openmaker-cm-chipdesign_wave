@@ -37,11 +37,11 @@ pinout:
   uo[0]: "R"
   uo[1]: "G"
   uo[2]: "B"
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[3]: "A"
+  uo[4]: "A"
+  uo[5]: "A"
+  uo[6]: "A"
+  uo[7]: "A"
 
   # Bidirectional pins
   uio[0]: ""
