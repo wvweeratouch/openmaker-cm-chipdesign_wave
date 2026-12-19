@@ -9,7 +9,7 @@ To use:
 - Add a 3-bit (or more) "rgb" output to the top level
 */
 
-module tt_um_vga_hv(clk, reset, hsync, vsync, display_on, hpos, vpos);
+module tt_um_vga_example_wave(clk, reset, hsync, vsync, display_on, hpos, vpos);
 
   input clk;
   input reset;
