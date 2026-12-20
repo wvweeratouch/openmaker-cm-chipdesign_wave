@@ -1,8 +1,8 @@
 /*
  * Surface wave + drops: three ripple sources drift across a water surface.
  * Flip ui_in[0] and a drop falls somewhere random: its own rings, a splash of noise, a low thump.
- * Workshop repo copy: top module tt_um_vga_wave, hvsync_generator comes from src/hvsync_generator.v.
- * To try it in https://vga-playground.com/ rename the module back to tt_um_vga_example.
+ * Workshop repo copy: the top is named in info.yaml, hvsync_generator comes from src/hvsync_generator.v.
+ * To try it in https://vga-playground.com/ give the top its playground name again (tt_um_vga_example).
  *
  * ui_in[0] = drop   (every flip drops one; the playground buttons are switches, so each click counts)
  * ui_in[1] = freeze the surface    ui_in[2] = lava palette    ui_in[3] = mute the sea wash
